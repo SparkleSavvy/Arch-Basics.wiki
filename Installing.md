@@ -16,7 +16,7 @@ the labels may differ, check them using `lsblk`
 - `mkfs.fat -F32 /dev/sda1` (your EFI partition)
 - `mkfs.ext4 /dev/sda2`
 
-### Mount the partitions:
+### Mount the partitions
 - `mount /dev/sda2 /mnt` - mount as root partition
 - `mkdir /mnt/boot` - create a partition for the boot loader
 - `mount /dev/sda1 /mnt/boot` - mount to the boot partition
